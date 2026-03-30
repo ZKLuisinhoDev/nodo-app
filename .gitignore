@@ -1,0 +1,65 @@
+# --- PROJECT-WIDE ---
+.DS_Store
+.env
+.idea/
+.vscode/
+
+# --- PYTHON (BACKEND) ---
+backend/__pycache__/
+backend/*.py[cod]
+backend/*$py.class
+backend/venv/
+backend/env/
+backend/ENV/
+backend/.venv/
+backend/.env/
+backend/db.sqlite3
+backend/db.sqlite3-journal
+backend/media/
+backend/staticfiles/
+backend/test_create_camp.py
+backend/check_tables.py
+backend/knowledge/
+
+# Django local settings
+backend/config/local_settings.py
+backend/.python-version
+
+# --- NODE (FRONTEND) ---
+front/node_modules/
+front/dist/
+front/dist-ssr/
+front/*.local
+front/.env
+front/.env.*
+front/npm-debug.log*
+front/yarn-debug.log*
+front/yarn-error.log*
+front/pnpm-debug.log*
+
+# Vite coverage files
+front/coverage/
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
